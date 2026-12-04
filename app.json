@@ -2,6 +2,7 @@
   "expo": {
     "name": "blip-mobile",
     "slug": "blip-mobile",
+    "platforms": ["ios", "android"],
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -23,6 +24,17 @@
     },
     "plugins": [
       "expo-secure-store"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d3ac0bd5-343e-42b0-ac93-8ade460e3151"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/d3ac0bd5-343e-42b0-ac93-8ade460e3151"
+    }
   }
 }
